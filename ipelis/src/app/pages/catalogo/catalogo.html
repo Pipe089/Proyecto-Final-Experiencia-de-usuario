@@ -1,0 +1,19 @@
+<div class="catalogo-container">
+  <h3 class="text-center mb-4 fw-bold">Tienda de Películas</h3>
+
+  <div class="peliculas-grid">
+    <div class="pelicula-card" *ngFor="let p of peliculasFiltradas">
+
+      <div class="pelicula-img-container">
+        <img [src]="p.imagen" alt="{{p.nombre}}" class="pelicula-img">
+
+        <button class="btn btn-warning btn-comprar">Comprar</button>
+      </div>
+
+      <h5>{{ p.nombre }}</h5>
+      <p><strong>Año:</strong> {{ p.anio }}</p>
+      <p><strong>Género:</strong> {{ p.genero }}</p>
+      <p class="precio">$ {{ p.precio | number }}</p>
+    </div>
+  </div>
+</div>

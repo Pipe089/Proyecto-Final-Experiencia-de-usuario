@@ -1,0 +1,29 @@
+<div class="container py-5">
+
+    <h2 class="text-center text-white mb-4 fade-in-up">
+        Contenido Gratis
+    </h2>
+
+    <p class="text-center text-white-50 mb-5 fade-in-up delay-1">
+        Disfruta una selección especial de películas y series sin costo.
+    </p>
+
+    <div class="row">
+
+        <div class="col-md-3 mb-4 fade-in-up" *ngFor="let peli of peliculasFiltradas; let i = index"
+            [class]="'delay-' + (i + 2)">
+
+            <div class="free-card">
+                <img [src]="peli.imagen" class="img-fluid rounded" alt="{{peli.titulo}}">
+
+                <div class="overlay">
+                    <h5>{{ peli.titulo }}</h5>
+                    <button class="btn btn-primary mt-2">Ver ahora</button>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

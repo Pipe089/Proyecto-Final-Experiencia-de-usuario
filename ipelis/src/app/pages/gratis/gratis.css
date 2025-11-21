@@ -1,0 +1,71 @@
+.free-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  height: 450px; /* altura uniforme */
+}
+
+.free-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* recorta proporcionalmente */
+  border-radius: 15px;
+}
+
+/* Hover */
+.free-card:hover {
+  transform: scale(1.05);
+}
+
+/* Overlay */
+.free-card .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  flex-direction: column;
+  color: white;
+  border-radius: 15px;
+}
+
+.free-card:hover .overlay {
+  opacity: 1;
+}
+
+/* Animaciones */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.delay-1 { animation-delay: .2s; }
+.delay-2 { animation-delay: .4s; }
+.delay-3 { animation-delay: .6s; }
+.delay-4 { animation-delay: .8s; }
+.delay-5 { animation-delay: 1s; }
+
+/* Botón rojo estilo iPelis */
+.btn-primary {
+  background-color: #e08b03;
+  border-color: #e08b03;
+}
+
+.btn-primary:hover {
+  background-color: #c87c03;
+  border-color: #c87c03;
+}

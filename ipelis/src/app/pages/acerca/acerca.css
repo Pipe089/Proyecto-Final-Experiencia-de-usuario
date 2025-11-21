@@ -1,0 +1,120 @@
+.titulo-container {
+  color: white;
+  padding-top: 40px;
+}
+
+/* Marca */
+.brand {
+  color: #e09e03;
+  font-weight: bold;
+}
+
+/* Animaciones */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+.delay-1 {
+  animation-delay: 0.3s;
+}
+
+.delay-2 {
+  animation-delay: 0.6s;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.acerca-container {
+  max-width: 900px;
+  margin: auto;
+  padding-bottom: 60px;
+  animation: fadeSlide 0.8s ease;
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.titulo {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.subtitulo {
+  font-size: 1rem;
+  color: #eaeaea;
+}
+
+.info-box {
+  background: rgba(0, 0, 0, 0.35);
+  padding: 20px;
+  border-radius: 14px;
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,0.15);
+  margin-bottom: 35px;
+}
+
+/* Títulos de cada sección */
+.section-title {
+  font-weight: bold;
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+
+/* Grid de desarrolladores */
+.dev-grid {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.dev-card {
+  background: white;
+  color: #333;
+  width: 240px;
+  padding: 18px 15px;
+  border-radius: 14px;
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+}
+
+.dev-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.25);
+}
+
+.dev-card h4 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.dev-card p {
+  font-size: 0.9rem;
+  color: #ff0000;
+}
+
+/* Datos de compañía y universidad */
+.dato {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+
+

@@ -1,0 +1,32 @@
+<div class="titulo-container d-flex flex-column justify-content-center align-items-center text-center">
+  <h1 class="titulo fade-in-up">Acerca de <span class="brand">iPelis</span></h1>
+
+  <p class="subtitulo fade-in-up delay-1">
+    Conoce más sobre nuestro equipo y el proyecto.
+  </p>
+</div>
+
+<div class="acerca-container container">
+
+  <div class="info-box mt-5">
+    <h3 class="section-title text-center">Nuestro Equipo</h3>
+
+    <div class="dev-grid">
+      <div class="dev-card" *ngFor="let dev of desarrolladores">
+        <h4>{{ dev.nombre }}</h4>
+        <p>{{ dev.rol }}</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="info-box mt-5">
+    <h3 class="section-title text-center">Compañía</h3>
+    <p class="text-center dato">{{ compania }}</p>
+  </div>
+
+  <div class="info-box mt-5 mb-5">
+    <h3 class="section-title text-center">Ingeniería de Sistemas</h3>
+    <p class="text-center dato">{{ universidad }}</p>
+  </div>
+
+</div>
